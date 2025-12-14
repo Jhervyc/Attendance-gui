@@ -1,0 +1,3 @@
+12-12-2025_attendance.txt,12-12-2025
+Jhervy Miguel B. Cosejo,Absent
+asd,Present

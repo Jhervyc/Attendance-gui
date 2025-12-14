@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-77effe48809c31495ad5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "AttendanceGUI",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "AttendanceGUI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AttendanceGUI-Debug-7c397b6bdda78d2c6a84.json",
+					"name" : "AttendanceGUI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "AttendanceGUI_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AttendanceGUI_autogen-Debug-6b59dc6efe1979668295.json",
+					"name" : "AttendanceGUI_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "AttendanceGUI_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AttendanceGUI_autogen_timestamp_deps-Debug-d7006a4d6a5547b80172.json",
+					"name" : "AttendanceGUI_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Qt/Saves/AttendanceGUI/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "C:/Qt/Saves/AttendanceGUI"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
